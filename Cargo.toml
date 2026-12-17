@@ -1,0 +1,6 @@
+[workspace]
+resolver = "2"
+members = ["rustrand", "rustrand-macros"]
+
+[profile.dev]
+opt-level = 2

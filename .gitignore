@@ -1,0 +1,4 @@
+target/
+bench/sv/obj_*/
+__pycache__/
+bench/run.log

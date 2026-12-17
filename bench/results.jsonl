@@ -1,0 +1,54 @@
+{"tool": "rustrand-fast", "bench": "B1", "n": 2000, "us": 2.1, "fail": 0, "metric": 0.5435, "engine": "search", "bdd_nodes": 0, "first_us": 2}
+{"tool": "rustrand-fast", "bench": "B2", "n": 2000, "us": 6.11, "fail": 0, "metric": 0.248, "engine": "search", "bdd_nodes": 0, "first_us": 7}
+{"tool": "rustrand-fast", "bench": "B3", "n": 2000, "us": 1.55, "fail": 0, "metric": 0.0145, "engine": "search", "bdd_nodes": 0, "first_us": 2}
+{"tool": "rustrand-fast", "bench": "B4", "n": 2000, "us": 73.05, "fail": 0, "metric": 25.227, "engine": "search", "bdd_nodes": 0, "first_us": 73}
+{"tool": "rustrand-fast", "bench": "B5", "n": 2000, "us": 415.64, "fail": 0, "metric": 0.478, "engine": "search", "bdd_nodes": 0, "first_us": 399}
+{"tool": "rustrand-fast", "bench": "B6", "n": 2000, "us": 5324.54, "fail": 1995, "metric": 1.0, "engine": "search", "bdd_nodes": 0, "first_us": 77}
+{"tool": "rustrand-fast", "bench": "B7", "n": 2000, "us": 591.23, "fail": 0, "metric": 0.064, "engine": "search", "bdd_nodes": 0, "first_us": 459}
+{"tool": "rustrand-fast", "bench": "B8", "n": 2000, "us": 20.41, "fail": 0, "metric": 0.2065, "engine": "search", "bdd_nodes": 0, "first_us": 33}
+{"tool": "rustrand-fast", "bench": "B9", "n": 2000, "us": 54.89, "fail": 0, "metric": 0.4945, "engine": "search", "bdd_nodes": 0, "first_us": 7}
+{"tool": "rustrand-uniform", "bench": "B1", "n": 2000, "us": 1.94, "fail": 0, "metric": 0.5435, "engine": "search", "bdd_nodes": 0, "first_us": 2}
+{"tool": "rustrand-uniform", "bench": "B2", "n": 2000, "us": 20.7, "fail": 0, "metric": 0.001, "engine": "search", "bdd_nodes": 0, "first_us": 20}
+{"tool": "rustrand-uniform", "bench": "B3", "n": 2000, "us": 1.57, "fail": 0, "metric": 0.0145, "engine": "search", "bdd_nodes": 0, "first_us": 2}
+{"tool": "rustrand-uniform", "bench": "B4", "n": 2000, "us": 1440.45, "fail": 0, "metric": 25.122, "engine": "search", "bdd_nodes": 0, "first_us": 4007}
+{"tool": "rustrand-uniform", "bench": "B5", "n": 2000, "us": 432.14, "fail": 0, "metric": 0.478, "engine": "search", "bdd_nodes": 0, "first_us": 397}
+{"tool": "rustrand-uniform", "bench": "B6", "n": 2000, "us": 5203.17, "fail": 1995, "metric": 1.0, "engine": "search", "bdd_nodes": 0, "first_us": 55}
+{"tool": "rustrand-uniform", "bench": "B7", "n": 2000, "us": 818.43, "fail": 0, "metric": 0.064, "engine": "search", "bdd_nodes": 0, "first_us": 807}
+{"tool": "rustrand-uniform", "bench": "B8", "n": 2000, "us": 94.25, "fail": 0, "metric": 0.1935, "engine": "search", "bdd_nodes": 0, "first_us": 36}
+{"tool": "rustrand-uniform", "bench": "B9", "n": 2000, "us": 55.49, "fail": 0, "metric": 0.4945, "engine": "search", "bdd_nodes": 0, "first_us": 7}
+{"tool": "rustrand-hybrid", "bench": "B1", "n": 2000, "us": 1.54, "fail": 0, "metric": 0.4955, "engine": "bdd", "bdd_nodes": 100, "first_us": 80}
+{"tool": "rustrand-hybrid", "bench": "B2", "n": 2000, "us": 1.44, "fail": 0, "metric": 0.002, "engine": "bdd", "bdd_nodes": 84, "first_us": 51}
+{"tool": "rustrand-hybrid", "bench": "B3", "n": 2000, "us": 3.3, "fail": 0, "metric": 0.0145, "engine": "bdd", "bdd_nodes": 129, "first_us": 83}
+{"tool": "rustrand-hybrid", "bench": "B4", "n": 2000, "us": 5.86, "fail": 0, "metric": 7.0275, "engine": "bdd", "bdd_nodes": 1134894, "first_us": 812291}
+{"tool": "rustrand-hybrid", "bench": "B5", "n": 2000, "us": 77.46, "fail": 0, "metric": 0.496, "engine": "bdd", "bdd_nodes": 215257, "first_us": 69193}
+{"tool": "rustrand-hybrid", "bench": "B6", "n": 2000, "us": 7365.93, "fail": 0, "metric": 1.0, "engine": "smt", "bdd_nodes": 0, "first_us": 1706720}
+{"tool": "rustrand-hybrid", "bench": "B7", "n": 2000, "us": 980.92, "fail": 0, "metric": 0.064, "engine": "search", "bdd_nodes": 0, "first_us": 1518846}
+{"tool": "rustrand-hybrid", "bench": "B8", "n": 2000, "us": 5.37, "fail": 0, "metric": 0.1935, "engine": "bdd", "bdd_nodes": 385, "first_us": 179}
+{"tool": "rustrand-hybrid", "bench": "B9", "n": 2000, "us": 1.01, "fail": 0, "metric": 0.517, "engine": "bdd", "bdd_nodes": 116, "first_us": 42}
+{"tool": "pyvsc", "bench": "B1", "n": 2000, "us": 1302.2, "fail": 0, "metric": 0.516, "first_us": 226800}
+{"tool": "pyvsc", "bench": "B2", "n": 2000, "us": 1577.63, "fail": 0, "metric": 0.0305, "first_us": 6149}
+{"tool": "pyvsc", "bench": "B3", "n": 2000, "us": 982.2, "fail": 0, "metric": 0.009, "first_us": 9545}
+{"tool": "pyvsc", "bench": "B4", "n": 2000, "us": 6461.1, "fail": 0, "metric": 10.519, "first_us": 17148}
+{"tool": "pyvsc", "bench": "B5", "n": 2000, "us": 6787.02, "fail": 0, "metric": 0.499, "first_us": 17821}
+{"tool": "pyvsc", "bench": "B6", "n": 781, "us": 25631.19, "fail": 0, "metric": 1.0, "first_us": 28992}
+{"tool": "pyvsc", "bench": "B7", "n": 1594, "us": 12549.94, "fail": 0, "metric": 0.07591, "first_us": 16829}
+{"tool": "pyvsc", "bench": "B8", "n": 2000, "us": 4315.25, "fail": 0, "metric": 0.191, "first_us": 8582}
+{"tool": "pyvsc", "bench": "B9", "n": 2000, "us": 1555.51, "fail": 0, "metric": 0.504, "first_us": 5978}
+{"tool": "constrainedrandom", "bench": "B1", "n": 2000, "us": 5.5, "fail": 0, "metric": 0.0, "first_us": 41}
+{"tool": "constrainedrandom", "bench": "B2", "n": 2000, "us": 4.46, "fail": 0, "metric": 0.001, "first_us": 137}
+{"tool": "constrainedrandom", "bench": "B3", "n": 2000, "us": 2.73, "fail": 0, "metric": 0.0115, "first_us": 23}
+{"tool": "constrainedrandom", "bench": "B4", "n": 2000, "us": 3055.28, "fail": 1993, "metric": 4.0, "first_us": 2835}
+{"tool": "constrainedrandom", "bench": "B5", "n": 48, "us": 419954.76, "fail": 48, "metric": null, "first_us": 392574}
+{"tool": "constrainedrandom", "bench": "B6", "n": 2000, "us": 33.25, "fail": 2000, "metric": null, "first_us": 68}
+{"tool": "constrainedrandom", "bench": "B7", "n": 2000, "us": 872.65, "fail": 0, "metric": 0.0655, "first_us": 852}
+{"tool": "constrainedrandom", "bench": "B8", "n": 2000, "us": 15.83, "fail": 0, "metric": 0.0, "first_us": 51}
+{"tool": "constrainedrandom", "bench": "B9", "n": 2000, "us": 38.57, "fail": 1991, "metric": 0.33333, "first_us": 91}
+{"tool": "verilator", "bench": "B1", "n": 2000, "us": 5205.32, "fail": 0, "metric": 0.5015, "build_s": 1.5}
+{"tool": "verilator", "bench": "B2", "n": 2000, "us": 877.34, "fail": 0, "metric": 0.0005, "build_s": 0.4}
+{"tool": "verilator", "bench": "B3", "n": 2000, "us": 1962.15, "fail": 0, "metric": 0.014, "build_s": 0.2}
+{"tool": "verilator", "bench": "B4", "n": 325, "us": 4086.02, "fail": 0, "metric": 4.35385, "build_s": 0.2}
+{"tool": "verilator", "bench": "B5", "n": 2000, "us": 3990.65, "fail": 0, "metric": 0.5, "build_s": 0.3}
+{"tool": "verilator", "bench": "B6", "n": 238, "us": 72845.22, "fail": 0, "metric": 1.0, "build_s": 0.9}
+{"tool": "verilator", "bench": "B7", "n": 31, "us": 223152.35, "fail": 0, "metric": 0.03226, "build_s": 0.2}
+{"tool": "verilator", "bench": "B8", "n": 2000, "us": 5742.56, "fail": 0, "metric": 0.2145, "build_s": 0.2}
+{"tool": "verilator", "bench": "B9", "n": 824, "us": 1001.32, "fail": 0, "metric": 0.5, "build_s": 0.2}
